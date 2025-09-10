@@ -1,0 +1,16 @@
+export const darkTheme = {
+  mode: "dark",
+  background: "#0d1b2a",
+  card: "#1b263b",
+  text: "#e0eaff",
+  label: "#8faacc",
+  border: "#2c3e50",
+  buttonPrimary: "#4da6ff",
+  buttonDanger: "#ff4d4d",
+  result: "#3399ff",
+  infoBg: "#1b263b",
+  infoBorder: "#4da6ff",
+  accent: "#4da6ff",
+  progressBg: "#2c3e50",
+  shadow: "#000",
+};

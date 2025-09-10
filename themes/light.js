@@ -1,0 +1,16 @@
+export const lightTheme = {
+  mode: "light",
+  background: "#f0f6ff",
+  card: "#ffffff",
+  text: "#212121",
+  label: "#555",
+  border: "#ccc",
+  buttonPrimary: "#007bff",
+  buttonDanger: "#dc3545",
+  result: "#007bff",
+  infoBg: "#e6f0ff",
+  infoBorder: "#99c2ff",
+  accent: "#0059b3",
+  progressBg: "#cce0ff",
+  shadow: "#999",
+};
